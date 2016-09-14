@@ -1,1 +1,1 @@
-Here is a complete decision of Gem Stones task from Hackerrank.com. Decision written in C. Task is located at: https://www.hackerrank.com/challenges/gem-stones
+Here is a complete solution of **Gem Stones** task from Hackerrank.com. Solution written in **C**. Task is located at: https://www.hackerrank.com/challenges/gem-stones
